@@ -1,0 +1,10 @@
+FASTA_DIR = "/n/core/Bioinformatics/PublicData"
+LOGO_PATH = '/n/ngs/tools/robopubdata/Scundo_roboPub/assets/logo/BioTools_transparent_PData.png'
+SENDER_EMAIL = "bioinfo@stowers.org"
+ADMIN_EMAIL = "bioinfo@stowers.org"
+SCRNA_PUB = "/n/ngs/tools/robopubdata/scRNAseq_roboPub/"
+ROBOINDEX_CSV = "/n/analysis/genomes/sampleSheet_ROBOINDEX_2023.csv"
+PATH_ROBO_PUB_RUN = "/n/ngs/tools/robopubdata/run_robopub.py"
+PYTHON_PATH = "/home/compbio_svc/miniconda3/envs/R-SECUNDO3/bin/python"
+NF_FETCHING = "/n/ngs/tools/robopubdata/nf-core-fetchngs_1.12.0"
+SCUNDO_PUB = "/n/ngs/tools/robopubdata/Scundo_roboPub"

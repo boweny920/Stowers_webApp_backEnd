@@ -1,0 +1,10 @@
+==> 2025-02-08 22:30:42 <==
+# cmd: /home/by2747/miniconda3/bin/mamba install bioconda::subread -y
+# conda version: 3.8.0
++conda-forge::_libgcc_mutex-0.1-conda_forge
++conda-forge::libgomp-14.2.0-h77fa898_1
++conda-forge::_openmp_mutex-4.5-2_gnu
++conda-forge::libgcc-14.2.0-h77fa898_1
++conda-forge::libzlib-1.3.1-hb9d3cd8_2
++bioconda::subread-2.0.8-h577a1d6_0
+# update specs: ["bioconda::subread"]

@@ -1,0 +1,191 @@
+{
+    "arch": "x86_64",
+    "build": "h577a1d6_0",
+    "build_number": 0,
+    "build_string": "h577a1d6_0",
+    "channel": "bioconda",
+    "constrains": [],
+    "depends": [
+        "libgcc >=13",
+        "libzlib >=1.3.1,<2.0a0"
+    ],
+    "extracted_package_dir": "/home/by2747/.local/share/mamba/pkgs/subread-2.0.8-h577a1d6_0",
+    "files": [
+        "annotation/hg19_RefSeq_exon.txt",
+        "annotation/hg38_RefSeq_exon.txt",
+        "annotation/mm10_RefSeq_exon.txt",
+        "annotation/mm39_RefSeq_exon.txt.gz",
+        "annotation/mm9_RefSeq_exon.txt",
+        "bin/exactSNP",
+        "bin/featureCounts",
+        "bin/flattenGTF",
+        "bin/genRandomReads",
+        "bin/propmapped",
+        "bin/qualityScores",
+        "bin/removeDup",
+        "bin/repair",
+        "bin/subindel",
+        "bin/subjunc",
+        "bin/sublong",
+        "bin/subread-align",
+        "bin/subread-buildindex",
+        "bin/subread-fullscan"
+    ],
+    "fn": "subread-2.0.8-h577a1d6_0.tar.bz2",
+    "license": "GPL-3.0-only",
+    "license_family": "GPL3",
+    "link": {
+        "source": "/home/by2747/.local/share/mamba/pkgs/subread-2.0.8-h577a1d6_0",
+        "type": 1
+    },
+    "md5": "acffc759ff630a3a6fbc8f4f4426c9ea",
+    "name": "subread",
+    "package_tarball_full_path": "/home/by2747/.local/share/mamba/pkgs/subread-2.0.8-h577a1d6_0.tar.bz2",
+    "paths_data": {
+        "paths": [
+            {
+                "_path": "annotation/hg19_RefSeq_exon.txt",
+                "path_type": "hardlink",
+                "sha256": "3e60486dd16a1ab7285dc97680b1e835de563fbaa04c5b8cb6af56fdf08c9134",
+                "sha256_in_prefix": "3e60486dd16a1ab7285dc97680b1e835de563fbaa04c5b8cb6af56fdf08c9134",
+                "size_in_bytes": 7171176
+            },
+            {
+                "_path": "annotation/hg38_RefSeq_exon.txt",
+                "path_type": "hardlink",
+                "sha256": "787ff872da70d13536ad0db516767fe014324acf13fe4af9d0c12b8ad2041ad5",
+                "sha256_in_prefix": "787ff872da70d13536ad0db516767fe014324acf13fe4af9d0c12b8ad2041ad5",
+                "size_in_bytes": 8374242
+            },
+            {
+                "_path": "annotation/mm10_RefSeq_exon.txt",
+                "path_type": "hardlink",
+                "sha256": "fe5911031dfcda774badb4b029c2c10dd4b2b11a503a43526646a427ec164f91",
+                "sha256_in_prefix": "fe5911031dfcda774badb4b029c2c10dd4b2b11a503a43526646a427ec164f91",
+                "size_in_bytes": 7246621
+            },
+            {
+                "_path": "annotation/mm39_RefSeq_exon.txt.gz",
+                "path_type": "hardlink",
+                "sha256": "dcfe01674df9810e3a526bda7ad3b8f33ac2bf4f6574c6c0a3b3ba49f6d3befe",
+                "sha256_in_prefix": "dcfe01674df9810e3a526bda7ad3b8f33ac2bf4f6574c6c0a3b3ba49f6d3befe",
+                "size_in_bytes": 2507576
+            },
+            {
+                "_path": "annotation/mm9_RefSeq_exon.txt",
+                "path_type": "hardlink",
+                "sha256": "fa187e4010c6dc8381fb8381f3acfff39ae7532b7925bfb196ae1ada92dec773",
+                "sha256_in_prefix": "fa187e4010c6dc8381fb8381f3acfff39ae7532b7925bfb196ae1ada92dec773",
+                "size_in_bytes": 7104174
+            },
+            {
+                "_path": "bin/exactSNP",
+                "path_type": "hardlink",
+                "sha256": "bb7a50089a57d9c43db3a3e416c36a8199bbd2024c79a236267d2f71114625e0",
+                "sha256_in_prefix": "83e84f24e18cae4674bf14f37636d77668a559cc93acf4fabe98b26c5e9035b5",
+                "size_in_bytes": 2173344
+            },
+            {
+                "_path": "bin/featureCounts",
+                "path_type": "hardlink",
+                "sha256": "736523d58d8c85fc36f44b506c940adae6b09b16624f6ef2d8be571be0cf2da8",
+                "sha256_in_prefix": "83e84f24e18cae4674bf14f37636d77668a559cc93acf4fabe98b26c5e9035b5",
+                "size_in_bytes": 2475120
+            },
+            {
+                "_path": "bin/flattenGTF",
+                "path_type": "hardlink",
+                "sha256": "683ad409c5e17d5ba3c39eeffa85f4174e7c31467aca47d0a16fe4eea863df7b",
+                "sha256_in_prefix": "83e84f24e18cae4674bf14f37636d77668a559cc93acf4fabe98b26c5e9035b5",
+                "size_in_bytes": 2070776
+            },
+            {
+                "_path": "bin/genRandomReads",
+                "path_type": "hardlink",
+                "sha256": "571e93c0be33d43a6f73feb25a9223edfe0fa082689a29d688e5063ebbda93c5",
+                "sha256_in_prefix": "83e84f24e18cae4674bf14f37636d77668a559cc93acf4fabe98b26c5e9035b5",
+                "size_in_bytes": 2111960
+            },
+            {
+                "_path": "bin/propmapped",
+                "path_type": "hardlink",
+                "sha256": "82e297fdb39f551dc22e87f4d1a58151dc01dc8d5f31dcff1b101ce8feec0eb0",
+                "sha256_in_prefix": "83e84f24e18cae4674bf14f37636d77668a559cc93acf4fabe98b26c5e9035b5",
+                "size_in_bytes": 2073712
+            },
+            {
+                "_path": "bin/qualityScores",
+                "path_type": "hardlink",
+                "sha256": "6c61a4ed6e8f395850e49653cffb9ded120fb27b7a146b38bd5a97c7c96e90e6",
+                "sha256_in_prefix": "83e84f24e18cae4674bf14f37636d77668a559cc93acf4fabe98b26c5e9035b5",
+                "size_in_bytes": 2078184
+            },
+            {
+                "_path": "bin/removeDup",
+                "path_type": "hardlink",
+                "sha256": "dd7be00de6426bfb6141fccbb0bbd3ab738ad15644e92b4512d02cee712c39fa",
+                "sha256_in_prefix": "83e84f24e18cae4674bf14f37636d77668a559cc93acf4fabe98b26c5e9035b5",
+                "size_in_bytes": 2072520
+            },
+            {
+                "_path": "bin/repair",
+                "path_type": "hardlink",
+                "sha256": "e319aabdef99c2bb9984a3672fe84a72dd1c8496727b748bcd91cac99a7f6fb7",
+                "sha256_in_prefix": "83e84f24e18cae4674bf14f37636d77668a559cc93acf4fabe98b26c5e9035b5",
+                "size_in_bytes": 2063584
+            },
+            {
+                "_path": "bin/subindel",
+                "path_type": "hardlink",
+                "sha256": "e166f5ed9a9058dd8d782b92dc3a768693a19b925d815b7498a8194a90a6f026",
+                "sha256_in_prefix": "83e84f24e18cae4674bf14f37636d77668a559cc93acf4fabe98b26c5e9035b5",
+                "size_in_bytes": 2077816
+            },
+            {
+                "_path": "bin/subjunc",
+                "path_type": "hardlink",
+                "sha256": "741caec55f8a118233dcac2e6f4f377b4f08eba26f4a6fce4731bb5952b1ee05",
+                "sha256_in_prefix": "83e84f24e18cae4674bf14f37636d77668a559cc93acf4fabe98b26c5e9035b5",
+                "size_in_bytes": 2100424
+            },
+            {
+                "_path": "bin/sublong",
+                "path_type": "hardlink",
+                "sha256": "2cccb69a541d030c79f22cf189c20a73c8b649ed80580bf0ea76adefb582cd19",
+                "sha256_in_prefix": "83e84f24e18cae4674bf14f37636d77668a559cc93acf4fabe98b26c5e9035b5",
+                "size_in_bytes": 334888
+            },
+            {
+                "_path": "bin/subread-align",
+                "path_type": "hardlink",
+                "sha256": "5e46f476d1a08263bc6ba0b46266f827693dbc27b38c1c39e8e0f639d588fc42",
+                "sha256_in_prefix": "83e84f24e18cae4674bf14f37636d77668a559cc93acf4fabe98b26c5e9035b5",
+                "size_in_bytes": 2099976
+            },
+            {
+                "_path": "bin/subread-buildindex",
+                "path_type": "hardlink",
+                "sha256": "743e1117fe281acff4e681be3c2b98de9c3a99b99472120d8af0239f4e916e6a",
+                "sha256_in_prefix": "83e84f24e18cae4674bf14f37636d77668a559cc93acf4fabe98b26c5e9035b5",
+                "size_in_bytes": 2121880
+            },
+            {
+                "_path": "bin/subread-fullscan",
+                "path_type": "hardlink",
+                "sha256": "b924591f07e3e7e39af887c1e8b9cf080f61d5b5bdf38a202cc44b34f61ac546",
+                "sha256_in_prefix": "83e84f24e18cae4674bf14f37636d77668a559cc93acf4fabe98b26c5e9035b5",
+                "size_in_bytes": 2065840
+            }
+        ],
+        "paths_version": 1
+    },
+    "platform": "linux",
+    "requested_spec": "bioconda::subread",
+    "sha256": "dbbac454c26fcc950238741e35802c952a22f858cb84fe46091882e9132470fe",
+    "size": 25265129,
+    "subdir": "linux-64",
+    "timestamp": 1733866853749,
+    "track_features": "",
+    "url": "https://conda.anaconda.org/bioconda/linux-64/subread-2.0.8-h577a1d6_0.tar.bz2",
+    "version": "2.0.8"
+}
